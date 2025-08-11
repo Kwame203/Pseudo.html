@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo class</title>
+
+</head>
+
+<body>
+    <h1> Welcome to the space explorer's club </h1>
+    <ul>
+        <li>Moon Missions</li>
+        <li>Mars rovers</li>
+        <li>International Space Station</li>
+        <li>Telescopes and stars</li>
+        <li>Black holes Mysteries</li>
+    </ul>
+    <p>Space exploration has always captivated human imagination. Its a journey to the unknown </p>
+
+    <p>Space exploration has always captivated human imagination. Its a journey to the unknown </p>
+    <a href="#">Join our mission</a>
+    <a href="#">Latest Space News</a>
+    <a href="#">Gallery of the universe</a>
+
+</body>
+
+<style>
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: blueviolet;
+        color: aquamarine;
+    }
+
+    h1 {
+        color: chartreuse;
+
+    }
+
+    /* Attribute Selector */
+    a {
+        color: coral;
+        text-decoration: none;
+    }
+
+    a:hover {
+        color: red;
+
+    }
+
+    /* Child Selector */
+    ul > li {
+        font-weight: bold;
+    }
+
+    /* Sibling Selector */
+    h1 + p {
+        background-color: blue;
+        padding: 10px;
+        border-radius: 5px;
+
+    }
+
+    /* :hover pseudo class */
+    ul li:hover {
+        color: red;
+    }
+
+    /* :nth-child(n) pseudo-class */
+    ul li:nth-child(3) {
+      background-color: red;
+    }
+    
+    /* not(selector) pseudo-class */
+    p:not(:first-of-type) {
+        text-decoration: underline;
+    }
+
+    /* ::before pseudo-element */
+    ul li::before {
+        content: "sun ";
+    }
+
+     /* ::after pseudo-element */
+    ul li::after {
+        content: " sun";
+    }
+
+    p::first-letter {
+        font-size: 200%;
+        color: blueviolet;
+    }
+</style> 
+
+
+
+</html>
